@@ -1,0 +1,55 @@
+
+# Dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# AI / ML models and datasets
+*.pt
+*.pth
+*.onnx
+*.h5
+models/
+datasets/
+
+# Uploads and generated files
+uploads/
+temp/
+tmp/
+
+# Database
+*.sqlite
+*.db
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Cache and coverage
+.cache/
+coverage/

@@ -1,0 +1,151 @@
+/* Additional styles for the expanded DukaanPilot AI analytics dashboard.
+   Keep DashboardAnalytics.css; this file supplements the existing theme. */
+
+.top-products-panel,
+.delivered-summary-panel {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+}
+
+.top-products-list {
+  display: flex;
+  flex-direction: column;
+  margin-top: 17px;
+}
+
+.top-product-row {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 0;
+  border-bottom: 1px solid #edf0ed;
+}
+
+.top-product-row:last-child {
+  border-bottom: 0;
+}
+
+.top-product-rank {
+  display: inline-flex;
+  width: 31px;
+  height: 31px;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9px;
+  background: #eaf8ee;
+  color: #15803d;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.top-product-copy {
+  display: flex;
+  min-width: 0;
+  flex: 1;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.top-product-copy strong {
+  overflow: hidden;
+  color: #2b3a2f;
+  font-size: 12px;
+  font-weight: 750;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.top-product-copy span,
+.top-product-stats span {
+  color: #7b877e;
+  font-size: 10px;
+}
+
+.top-product-stats {
+  display: flex;
+  flex-shrink: 0;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.top-product-stats strong {
+  color: #26372b;
+  font-size: 11px;
+  font-weight: 750;
+  white-space: nowrap;
+}
+
+.analytics-footnote {
+  margin: 14px 0 0;
+  color: #839087;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.delivery-stat {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 17px 0;
+  border-bottom: 1px solid #edf0ed;
+}
+
+.delivery-stat:first-of-type {
+  margin-top: 12px;
+}
+
+.delivery-stat:last-of-type {
+  border-bottom: 0;
+}
+
+.delivery-stat span {
+  color: #718078;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.delivery-stat strong {
+  max-width: 60%;
+  overflow-wrap: anywhere;
+  color: #17211b;
+  font-size: 14px;
+  font-weight: 750;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 600px) {
+  .top-product-row {
+    gap: 9px;
+  }
+
+  .top-product-rank {
+    width: 28px;
+    height: 28px;
+  }
+
+  .top-product-copy strong {
+    max-width: 150px;
+  }
+
+  .top-product-stats strong {
+    font-size: 10px;
+  }
+
+  .delivery-stat {
+    gap: 10px;
+  }
+
+  .delivery-stat span {
+    font-size: 11px;
+  }
+
+  .delivery-stat strong {
+    font-size: 12px;
+  }
+}
